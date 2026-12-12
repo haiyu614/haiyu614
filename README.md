@@ -42,7 +42,7 @@
 | :--- | :---: | :--- | :---: |
 | [**TencentCloud/octop-harness**](https://github.com/TencentCloud/octop-harness) `★ 202` | [#28](https://github.com/TencentCloud/octop-harness/pull/28) | feat(memory): configurable aux LLM call options (timeouts, budget, thinking) (TencentCloud/Octop#1360) | 2026-10-10 |
 | [**TencentCloud/Octop**](https://github.com/TencentCloud/Octop) `★ 13k` | [#1382](https://github.com/TencentCloud/Octop/pull/1382) | feat(memory): configurable distillation call limits (budget, timeouts) | 2026-10-10 |
-| [**TencentCloud/octop-memory**](https://github.com/TencentCloud/octop-memory) `★ 176` | [#6](https://github.com/TencentCloud/octop-memory/pull/6) | fix(memory): bound extraction completions with a default max_tokens budget (TencentCloud/Octop#1360) | 2026-10-09 |
+| [**TencentCloud/octop-memory**](https://github.com/TencentCloud/octop-memory) `★ 177` | [#6](https://github.com/TencentCloud/octop-memory/pull/6) | fix(memory): bound extraction completions with a default max_tokens budget (TencentCloud/Octop#1360) | 2026-10-09 |
 | [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 271k` | [#102250](https://github.com/NousResearch/hermes-agent/pull/102250) | fix(desktop): close preview tabs by live browser URL | 2026-09-29 |
 
 <details>
