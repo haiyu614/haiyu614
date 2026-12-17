@@ -4,7 +4,7 @@
   <!-- Header -->
   <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Open Source Contributions</text>
   <text x="252" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#7d8590">@haiyu614 · external repos</text>
-  <text x="812" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">Updated 2026-12-16</text>
+  <text x="812" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">Updated 2026-12-17</text>
 
   <!-- KPI Tiles -->
   
@@ -54,7 +54,7 @@
   
   <g>
     <text x="28" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e6edf3">NousResearch/hermes-agent</text>
-    <text x="360" y="188" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">★ 273k</text>
+    <text x="360" y="188" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">★ 274k</text>
     <rect x="376" y="179" width="276" height="10" rx="5" fill="#21262d" />
     <rect x="376" y="179" width="68" height="10" rx="5" fill="#a371f7" />
     <rect x="447" y="179" width="205" height="10" rx="5" fill="#3fb950" />
@@ -98,7 +98,7 @@
   </g>
   <g>
     <text x="28" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#e6edf3">MoonshotAI/kimi-code</text>
-    <text x="360" y="380" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">★ 8.4k</text>
+    <text x="360" y="380" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#7d8590">★ 8.5k</text>
     <rect x="376" y="371" width="276" height="10" rx="5" fill="#21262d" />
     <rect x="376" y="371" width="276" height="10" rx="5" fill="#3fb950" />
     <text x="812" y="380" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5"><tspan fill="#3fb950" font-weight="600">4 open</tspan></text>
