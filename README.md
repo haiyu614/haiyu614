@@ -3,7 +3,11 @@
 <h1>Hi, I'm haiyu614 👋</h1>
 
 <p>
-  <strong>CS @ Xiamen University</strong> · <strong>Backend (Go) & AI Agent Systems</strong> · <strong>Open Source Contributor</strong>
+  <strong>CS @ Xiamen University</strong> · <strong>Intern @ JD.com & Tencent</strong> · <strong>Open Source Contributor</strong>
+</p>
+
+<p>
+  <em>Focused on Agent harnesses, memory & context</em>
 </p>
 
 <p>
@@ -18,10 +22,10 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Computer Science & Technology @ **Xiamen University**
-- 🤖 Focused on **AI Agent harnesses, memory & context pipelines, and multi-channel gateways**
-- ⚙️ Building high-concurrency **Go microservices** and **TypeScript agent tooling**
-- 🌍 Active contributor across the AI Agent open-source ecosystem (**NousResearch**, **TencentCloud**, **MoonshotAI**, **HKUDS**, **OpenClaw**)
+- 🎓 **Education** — Computer Science & Technology @ **Xiamen University**
+- 💼 **Experience** — Intern @ **JD.com** · **Tencent**
+- 🤖 **Focus** — **Agent harnesses, memory & context**
+- 🌍 **Open Source** — Active contributor across the AI Agent ecosystem (**NousResearch**, **TencentCloud**, **MoonshotAI**, **HKUDS**, **OpenClaw**, **StablyAI**)
 
 ---
 
@@ -83,28 +87,11 @@
 
 ### 🛠️ Tech Stack
 
-**Languages**
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Backend & Infrastructure**
-
-![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
-
-**AI Agent & Tooling**
-
-![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
-![Agent Harness](https://img.shields.io/badge/Agent%20Harness-6E40C9?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Backend & Infra** | ![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white) |
+| **AI Agent & Tooling** | ![Agent Harness](https://img.shields.io/badge/Agent%20Harness-6E40C9?style=flat-square) ![Memory & Context](https://img.shields.io/badge/Memory%20%26%20Context-0969DA?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 ---
 
@@ -116,4 +103,8 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haiyu614/haiyu614/output/github-snake.svg" />
     <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/haiyu614/haiyu614/output/github-snake.svg" />
   </picture>
+</div>
+
+<div align="center">
+  <sub>Thanks for stopping by · Always happy to connect on Agent infrastructure & backend systems.</sub>
 </div>
