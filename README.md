@@ -23,8 +23,7 @@
 ### 🧑‍💻 About Me
 
 - 🎓 **Education** — Computer Science & Technology @ **Xiamen University**
-- 💼 **Experience** — Intern @ **JD.com** · **Tencent**
-- 🤖 **Focus** — **Agent harnesses, memory & context**
+- 💼 **Experience** — Intern @ **JD.com** @ **Tencent**
 - 🌍 **Open Source** — Active contributor across the AI Agent ecosystem (**NousResearch**, **TencentCloud**, **MoonshotAI**, **HKUDS**, **OpenClaw**, **StablyAI**)
 
 ---
