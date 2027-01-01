@@ -45,8 +45,8 @@
 | :--- | :---: | :--- | :---: |
 | [**TencentCloud/octop-harness**](https://github.com/TencentCloud/octop-harness) `★ 215` | [#28](https://github.com/TencentCloud/octop-harness/pull/28) | feat(memory): configurable aux LLM call options (timeouts, budget, thinking) (TencentCloud/Octop#1360) | 2026-10-10 |
 | [**TencentCloud/Octop**](https://github.com/TencentCloud/Octop) `★ 14k` | [#1382](https://github.com/TencentCloud/Octop/pull/1382) | feat(memory): configurable distillation call limits (budget, timeouts) | 2026-10-10 |
-| [**TencentCloud/octop-memory**](https://github.com/TencentCloud/octop-memory) `★ 191` | [#6](https://github.com/TencentCloud/octop-memory/pull/6) | fix(memory): bound extraction completions with a default max_tokens budget (TencentCloud/Octop#1360) | 2026-10-09 |
-| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 278k` | [#102250](https://github.com/NousResearch/hermes-agent/pull/102250) | fix(desktop): close preview tabs by live browser URL | 2026-09-29 |
+| [**TencentCloud/octop-memory**](https://github.com/TencentCloud/octop-memory) `★ 192` | [#6](https://github.com/TencentCloud/octop-memory/pull/6) | fix(memory): bound extraction completions with a default max_tokens budget (TencentCloud/Octop#1360) | 2026-10-09 |
+| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 279k` | [#102250](https://github.com/NousResearch/hermes-agent/pull/102250) | fix(desktop): close preview tabs by live browser URL | 2026-09-29 |
 
 <details>
 <summary><strong>🔄 Active / In-Review Pull Requests (14 PRs across 7 repos)</strong></summary>
@@ -54,12 +54,12 @@
 | Repository | PR | Summary | Opened |
 | :--- | :---: | :--- | :---: |
 | [**openclaw/openclaw**](https://github.com/openclaw/openclaw) `★ 397k` | [#138120](https://github.com/openclaw/openclaw/pull/138120) | fix(imap): deliver results in multi-channel setups | 2026-09-04 |
-| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 278k` | [#127364](https://github.com/NousResearch/hermes-agent/pull/127364) | fix(cli): port-free probe sees bind-freed listeners; repair four Windows-hostile tests | 2026-09-29 |
-| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 278k` | [#126577](https://github.com/NousResearch/hermes-agent/pull/126577) | fix(gateway): default the runtime-status PID check to the process home | 2026-09-28 |
-| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 278k` | [#125338](https://github.com/NousResearch/hermes-agent/pull/125338) | fix(tests): three native-Windows-only test defects (#124359) | 2026-09-27 |
-| [**stablyai/orca**](https://github.com/stablyai/orca) `★ 227k` | [#78256](https://github.com/stablyai/orca/pull/78256) | feat(editor): add in-window fullscreen mode for Markdown and document previews (#75674) | 2026-12-23 |
-| [**stablyai/orca**](https://github.com/stablyai/orca) `★ 227k` | [#78614](https://github.com/stablyai/orca/pull/78614) | feat(bots): add configurable default chat routing (Home, per-session, new) | 2026-12-23 |
-| [**stablyai/orca**](https://github.com/stablyai/orca) `★ 227k` | [#75893](https://github.com/stablyai/orca/pull/75893) | feat(project): configurable default agentCwd for multi-repo projects | 2026-12-21 |
+| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 279k` | [#127364](https://github.com/NousResearch/hermes-agent/pull/127364) | fix(cli): port-free probe sees bind-freed listeners; repair four Windows-hostile tests | 2026-09-29 |
+| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 279k` | [#126577](https://github.com/NousResearch/hermes-agent/pull/126577) | fix(gateway): default the runtime-status PID check to the process home | 2026-09-28 |
+| [**NousResearch/hermes-agent**](https://github.com/NousResearch/hermes-agent) `★ 279k` | [#125338](https://github.com/NousResearch/hermes-agent/pull/125338) | fix(tests): three native-Windows-only test defects (#124359) | 2026-09-27 |
+| [**stablyai/orca**](https://github.com/stablyai/orca) `★ 229k` | [#78256](https://github.com/stablyai/orca/pull/78256) | feat(editor): add in-window fullscreen mode for Markdown and document previews (#75674) | 2026-12-23 |
+| [**stablyai/orca**](https://github.com/stablyai/orca) `★ 229k` | [#78614](https://github.com/stablyai/orca/pull/78614) | feat(bots): add configurable default chat routing (Home, per-session, new) | 2026-12-23 |
+| [**stablyai/orca**](https://github.com/stablyai/orca) `★ 229k` | [#75893](https://github.com/stablyai/orca/pull/75893) | feat(project): configurable default agentCwd for multi-repo projects | 2026-12-21 |
 | [**HKUDS/nanobot**](https://github.com/HKUDS/nanobot) `★ 51k` | [#6062](https://github.com/HKUDS/nanobot/pull/6062) | fix(channels): notify chat channels when a fallback model serves a turn | 2026-10-04 |
 | [**TencentCloud/Octop**](https://github.com/TencentCloud/Octop) `★ 14k` | [#1303](https://github.com/TencentCloud/Octop/pull/1303) | feat(api): expose reload_pending on agent payloads so the rebuild window is visible | 2026-09-29 |
 | [**MoonshotAI/kimi-code**](https://github.com/MoonshotAI/kimi-code) `★ 8.5k` | [#4138](https://github.com/MoonshotAI/kimi-code/pull/4138) | fix(agent-core-v2): surface SessionStart hook stdout in context and transcript | 2026-10-06 |
